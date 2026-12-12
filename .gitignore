@@ -1,0 +1,23 @@
+# Generated data & output files (regenerate via src/generate_data.py)
+input.csv
+*.csv
+output_serial/
+output_parallel/
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets & environment files
+.env
+.env.*
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
